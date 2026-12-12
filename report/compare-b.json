@@ -1,0 +1,56 @@
+{
+  "stall": "STALL-B",
+  "from": 250,
+  "date": 300,
+  "stats": {
+    "unchanged": 1,
+    "lost": 0,
+    "added": 1,
+    "changed": 0
+  },
+  "delta": [
+    {
+      "id": "DUP-1",
+      "status": "added",
+      "previous": null,
+      "current": {
+        "id": "DUP-1",
+        "recipient": "WALK-IN",
+        "batch": "BATCH-B",
+        "state": "deferred",
+        "reasons": [
+          "lot cannot be handed over: A-TRAY-1"
+        ],
+        "lots": [],
+        "weight": 0,
+        "portions": 0,
+        "evidence": [
+          {
+            "roll": 5,
+            "ordinal": 1,
+            "from": 24,
+            "to": 128,
+            "digest": "494d3ebae1cf490167ad54b8fe90c0dce90368714474ba0568d31b101b40e140"
+          },
+          {
+            "roll": 6,
+            "ordinal": 2,
+            "from": 131,
+            "to": 269,
+            "digest": "4dc93991ee24f54abae876c8077bb1cc2af4a0329fe3ede459bf62189a16d20d"
+          },
+          {
+            "roll": 7,
+            "ordinal": 4,
+            "from": 394,
+            "to": 507,
+            "digest": "3bc791c812c6996c8916ed83bed3e42b89b9abbe82d3ad81aae168b5f4c8c141"
+          }
+        ]
+      }
+    }
+  ],
+  "omitted": 0,
+  "earlierPortions": 26,
+  "currentPortions": 26
+}

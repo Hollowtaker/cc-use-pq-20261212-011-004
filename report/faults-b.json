@@ -1,0 +1,16 @@
+{
+  "total": 1,
+  "valid": 4,
+  "copies": 0,
+  "disputedRecords": 0,
+  "rows": [
+    {
+      "roll": 8,
+      "section": 2,
+      "from": 145,
+      "to": 252,
+      "why": "section outside physical bounds"
+    }
+  ],
+  "omitted": 0
+}

@@ -1,0 +1,275 @@
+{
+  "present": true,
+  "stall": "STALL-B",
+  "hall": "HALL-B",
+  "time": 300,
+  "stock": {
+    "accepted": [
+      {
+        "id": "CLAIM-B",
+        "weight": 1800,
+        "sources": [
+          {
+            "roll": 5,
+            "ordinal": 2,
+            "from": 128,
+            "to": 244,
+            "digest": "c50e86339149c1eec8002002e32ad25792fa006e36aeccef8b49714f0c8bc22a"
+          },
+          {
+            "roll": 6,
+            "ordinal": 1,
+            "from": 24,
+            "to": 131,
+            "digest": "99e67962a5e9ff48c37fb8bd8808215c2d3a31adaa1b8222fb4e7a6e6842afd0"
+          }
+        ]
+      }
+    ],
+    "rejected": [],
+    "allocated": [
+      {
+        "id": "B-TRAY-1",
+        "event": "VISIT-B",
+        "batch": "BATCH-B",
+        "portions": 16,
+        "weight": 800,
+        "evidence": [
+          {
+            "roll": 5,
+            "ordinal": 2,
+            "from": 128,
+            "to": 244,
+            "digest": "c50e86339149c1eec8002002e32ad25792fa006e36aeccef8b49714f0c8bc22a"
+          },
+          {
+            "roll": 6,
+            "ordinal": 1,
+            "from": 24,
+            "to": 131,
+            "digest": "99e67962a5e9ff48c37fb8bd8808215c2d3a31adaa1b8222fb4e7a6e6842afd0"
+          },
+          {
+            "roll": 6,
+            "ordinal": 2,
+            "from": 131,
+            "to": 269,
+            "digest": "4dc93991ee24f54abae876c8077bb1cc2af4a0329fe3ede459bf62189a16d20d"
+          },
+          {
+            "roll": 7,
+            "ordinal": 1,
+            "from": 24,
+            "to": 146,
+            "digest": "1d6fff212bdcc35668c2480092ae0434bc2b4371b34bed5aea7425860115c911"
+          }
+        ]
+      },
+      {
+        "id": "B-TRAY-2",
+        "event": "VISIT-B",
+        "batch": "BATCH-B",
+        "portions": 10,
+        "weight": 500,
+        "evidence": [
+          {
+            "roll": 5,
+            "ordinal": 2,
+            "from": 128,
+            "to": 244,
+            "digest": "c50e86339149c1eec8002002e32ad25792fa006e36aeccef8b49714f0c8bc22a"
+          },
+          {
+            "roll": 6,
+            "ordinal": 1,
+            "from": 24,
+            "to": 131,
+            "digest": "99e67962a5e9ff48c37fb8bd8808215c2d3a31adaa1b8222fb4e7a6e6842afd0"
+          },
+          {
+            "roll": 6,
+            "ordinal": 2,
+            "from": 131,
+            "to": 269,
+            "digest": "4dc93991ee24f54abae876c8077bb1cc2af4a0329fe3ede459bf62189a16d20d"
+          },
+          {
+            "roll": 7,
+            "ordinal": 2,
+            "from": 146,
+            "to": 268,
+            "digest": "0d5d9abab80d15bf8b6d2e42b84322645868947101fbc3fa7841146c8c95bfe5"
+          }
+        ]
+      },
+      {
+        "id": "B-TRAY-3",
+        "event": "VISIT-B",
+        "batch": "BATCH-B",
+        "portions": 8,
+        "weight": 400,
+        "evidence": [
+          {
+            "roll": 5,
+            "ordinal": 2,
+            "from": 128,
+            "to": 244,
+            "digest": "c50e86339149c1eec8002002e32ad25792fa006e36aeccef8b49714f0c8bc22a"
+          },
+          {
+            "roll": 6,
+            "ordinal": 1,
+            "from": 24,
+            "to": 131,
+            "digest": "99e67962a5e9ff48c37fb8bd8808215c2d3a31adaa1b8222fb4e7a6e6842afd0"
+          },
+          {
+            "roll": 6,
+            "ordinal": 2,
+            "from": 131,
+            "to": 269,
+            "digest": "4dc93991ee24f54abae876c8077bb1cc2af4a0329fe3ede459bf62189a16d20d"
+          },
+          {
+            "roll": 8,
+            "ordinal": 1,
+            "from": 24,
+            "to": 145,
+            "digest": "609a4f2c01d19caffded711659b6970ceea4d2845cac106b41a0e2ad30e13414"
+          }
+        ]
+      }
+    ],
+    "portions": 34,
+    "remainingPortions": 86,
+    "inventory": [
+      {
+        "batch": "BATCH-B",
+        "filed": 1800,
+        "used": 1700,
+        "available": 100,
+        "sources": [
+          {
+            "roll": 5,
+            "ordinal": 2,
+            "from": 128,
+            "to": 244,
+            "digest": "c50e86339149c1eec8002002e32ad25792fa006e36aeccef8b49714f0c8bc22a"
+          },
+          {
+            "roll": 6,
+            "ordinal": 1,
+            "from": 24,
+            "to": 131,
+            "digest": "99e67962a5e9ff48c37fb8bd8808215c2d3a31adaa1b8222fb4e7a6e6842afd0"
+          }
+        ]
+      }
+    ]
+  },
+  "pickups": [
+    {
+      "id": "MOVE-B-1",
+      "recipient": "TEAM-B",
+      "batch": "BATCH-B",
+      "state": "cleared",
+      "reasons": [],
+      "lots": [
+        "B-TRAY-1",
+        "B-TRAY-2"
+      ],
+      "weight": 1300,
+      "portions": 26,
+      "evidence": [
+        {
+          "roll": 5,
+          "ordinal": 1,
+          "from": 24,
+          "to": 128,
+          "digest": "494d3ebae1cf490167ad54b8fe90c0dce90368714474ba0568d31b101b40e140"
+        },
+        {
+          "roll": 5,
+          "ordinal": 2,
+          "from": 128,
+          "to": 244,
+          "digest": "c50e86339149c1eec8002002e32ad25792fa006e36aeccef8b49714f0c8bc22a"
+        },
+        {
+          "roll": 6,
+          "ordinal": 1,
+          "from": 24,
+          "to": 131,
+          "digest": "99e67962a5e9ff48c37fb8bd8808215c2d3a31adaa1b8222fb4e7a6e6842afd0"
+        },
+        {
+          "roll": 6,
+          "ordinal": 2,
+          "from": 131,
+          "to": 269,
+          "digest": "4dc93991ee24f54abae876c8077bb1cc2af4a0329fe3ede459bf62189a16d20d"
+        },
+        {
+          "roll": 7,
+          "ordinal": 1,
+          "from": 24,
+          "to": 146,
+          "digest": "1d6fff212bdcc35668c2480092ae0434bc2b4371b34bed5aea7425860115c911"
+        },
+        {
+          "roll": 7,
+          "ordinal": 2,
+          "from": 146,
+          "to": 268,
+          "digest": "0d5d9abab80d15bf8b6d2e42b84322645868947101fbc3fa7841146c8c95bfe5"
+        },
+        {
+          "roll": 7,
+          "ordinal": 3,
+          "from": 268,
+          "to": 394,
+          "digest": "fcc00ba3478223c5664b2e9271e34d418e5a25e584f09b400439d640c4fce25a"
+        }
+      ]
+    },
+    {
+      "id": "DUP-1",
+      "recipient": "WALK-IN",
+      "batch": "BATCH-B",
+      "state": "deferred",
+      "reasons": [
+        "lot cannot be handed over: A-TRAY-1"
+      ],
+      "lots": [],
+      "weight": 0,
+      "portions": 0,
+      "evidence": [
+        {
+          "roll": 5,
+          "ordinal": 1,
+          "from": 24,
+          "to": 128,
+          "digest": "494d3ebae1cf490167ad54b8fe90c0dce90368714474ba0568d31b101b40e140"
+        },
+        {
+          "roll": 6,
+          "ordinal": 2,
+          "from": 131,
+          "to": 269,
+          "digest": "4dc93991ee24f54abae876c8077bb1cc2af4a0329fe3ede459bf62189a16d20d"
+        },
+        {
+          "roll": 7,
+          "ordinal": 4,
+          "from": 394,
+          "to": 507,
+          "digest": "3bc791c812c6996c8916ed83bed3e42b89b9abbe82d3ad81aae168b5f4c8c141"
+        }
+      ]
+    }
+  ],
+  "dispatched": [
+    "B-TRAY-1",
+    "B-TRAY-2"
+  ]
+}

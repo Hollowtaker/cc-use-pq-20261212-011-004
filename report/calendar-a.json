@@ -1,0 +1,52 @@
+{
+  "hall": "HALL-A",
+  "start": 90,
+  "end": 450,
+  "peak": 1,
+  "seconds": 320,
+  "coverage": [
+    {
+      "from": 90,
+      "to": 100,
+      "open": 0
+    },
+    {
+      "from": 100,
+      "to": 420,
+      "open": 1
+    },
+    {
+      "from": 420,
+      "to": 450,
+      "open": 0
+    }
+  ],
+  "openings": [
+    {
+      "stall": "STALL-A",
+      "open": 100,
+      "close": 420,
+      "capacity": 120,
+      "sources": [
+        {
+          "roll": 1,
+          "ordinal": 1,
+          "from": 24,
+          "to": 128,
+          "digest": "8187222dcfb65ad88b8eec7109534c4a437102df60cfaec19bdf754b46553eeb"
+        }
+      ]
+    }
+  ],
+  "total": 1,
+  "omittedIntervals": 0,
+  "evidence": [
+    {
+      "roll": 1,
+      "ordinal": 1,
+      "from": 24,
+      "to": 128,
+      "digest": "8187222dcfb65ad88b8eec7109534c4a437102df60cfaec19bdf754b46553eeb"
+    }
+  ]
+}

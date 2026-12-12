@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "used": 1916,
+  "outcomes": [
+    {
+      "recipient": "TEAM-A",
+      "results": [
+        {
+          "ok": true,
+          "recipient": "TEAM-A",
+          "portions": 20,
+          "weight": 1000
+        }
+      ]
+    },
+    {
+      "recipient": "TEAM-B",
+      "results": [
+        {
+          "ok": true,
+          "recipient": "TEAM-B",
+          "portions": 26,
+          "weight": 1300
+        }
+      ]
+    }
+  ]
+}

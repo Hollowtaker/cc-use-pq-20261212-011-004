@@ -1,0 +1,20 @@
+{
+  "hall": "HALL-A",
+  "totals": {
+    "stalls": 1,
+    "served": 1,
+    "deferred": 0,
+    "weight": 1000,
+    "portions": 20
+  },
+  "rows": [
+    {
+      "stall": "STALL-A",
+      "served": 1,
+      "total": 1,
+      "weight": 1000,
+      "remainingPortions": 88
+    }
+  ],
+  "omitted": 0
+}

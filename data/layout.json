@@ -1,0 +1,19 @@
+{
+  "groupA": {
+    "roll-1.tkr": 244,
+    "roll-2.tkr": 269,
+    "roll-3.tkr": 383
+  },
+  "groupB": {
+    "roll-5.tkr": 244,
+    "roll-6.tkr": 269,
+    "roll-7.tkr": 507,
+    "roll-8.tkr": 252
+  },
+  "bytesA": 896,
+  "bytesB": 1272,
+  "total": 2168,
+  "budget": 20971520,
+  "roll8CompleteLength": 260,
+  "roll8ReceivedLength": 252
+}

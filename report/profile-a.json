@@ -1,0 +1,51 @@
+{
+  "layout": {
+    "direct": 2,
+    "transformed": 1,
+    "complete": 3,
+    "partial": 0
+  },
+  "totals": {
+    "bytes": 896,
+    "sections": 7,
+    "faults": 0,
+    "unreadableBytes": 0
+  },
+  "rows": [
+    {
+      "roll": 1,
+      "bytes": 244,
+      "edition": 1,
+      "complete": true,
+      "checksum": "414b2e77d14b2287d84980adb6ca2d66c056c4283c0a9f11fb33936a385cc987",
+      "sections": 2,
+      "unreadableBytes": 0,
+      "firstRecord": 24,
+      "endOfLast": 244
+    },
+    {
+      "roll": 2,
+      "bytes": 269,
+      "edition": 1,
+      "complete": true,
+      "checksum": "52fbc20164ac7e8331f6564f5d96af8b4ba8c98fa05a750484cf9c093c5deda7",
+      "sections": 2,
+      "unreadableBytes": 0,
+      "firstRecord": 24,
+      "endOfLast": 269
+    },
+    {
+      "roll": 3,
+      "bytes": 383,
+      "edition": 2,
+      "complete": true,
+      "checksum": "8404d5e913ae7d79a6344bb9527e7488497c3bb19d3e4540e92f3dfba436b687",
+      "sections": 3,
+      "unreadableBytes": 0,
+      "firstRecord": 24,
+      "endOfLast": 383
+    }
+  ],
+  "omitted": 0,
+  "ignored": 0
+}

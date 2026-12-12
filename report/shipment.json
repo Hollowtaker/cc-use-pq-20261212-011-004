@@ -1,0 +1,218 @@
+{
+  "choices": [
+    {
+      "stall": "STALL-A",
+      "order": "MOVE-A-1",
+      "recipient": "TEAM-A",
+      "added": 896,
+      "status": "packed",
+      "reason": null
+    },
+    {
+      "stall": "STALL-B",
+      "order": "MOVE-B-1",
+      "recipient": "TEAM-B",
+      "added": 1020,
+      "status": "packed",
+      "reason": null
+    }
+  ],
+  "ceiling": 20971520,
+  "used": 1916,
+  "remaining": 20969604,
+  "groups": [
+    {
+      "recipient": "TEAM-A",
+      "certificates": [
+        {
+          "schema": "TRAY-CERT-1",
+          "stall": "STALL-A",
+          "order": "MOVE-A-1",
+          "recipient": "TEAM-A",
+          "date": 300,
+          "portions": 20,
+          "weight": 1000,
+          "tickets": [
+            {
+              "roll": 1,
+              "ordinal": 1,
+              "from": 24,
+              "to": 128,
+              "digest": "8187222dcfb65ad88b8eec7109534c4a437102df60cfaec19bdf754b46553eeb"
+            },
+            {
+              "roll": 1,
+              "ordinal": 2,
+              "from": 128,
+              "to": 244,
+              "digest": "330ec9c3a3d44fe5a4934b2644caa6bdd09c7836f1a43f5050e14d8c1dd286e8"
+            },
+            {
+              "roll": 2,
+              "ordinal": 1,
+              "from": 24,
+              "to": 131,
+              "digest": "6ce9658143e5e2947446baaf04a6e9895787be35eb70efd1a843bc879ddc8b4a"
+            },
+            {
+              "roll": 2,
+              "ordinal": 2,
+              "from": 131,
+              "to": 269,
+              "digest": "f79f7a0b59ab0109ce2c1d69cdcce7a019b6a57a3b51d9b6f716d721bba04824"
+            },
+            {
+              "roll": 3,
+              "ordinal": 1,
+              "from": 24,
+              "to": 146,
+              "digest": "c19a111238c112a1179a27db2be5cf5e55e6f5643eee11758217b23fbcaf68fe"
+            },
+            {
+              "roll": 3,
+              "ordinal": 3,
+              "from": 268,
+              "to": 383,
+              "digest": "3da6ae6ce4f62206e8579bc6100daa731538ddb4254e2dbf1fed9d97016c5dcb"
+            }
+          ],
+          "originals": [
+            {
+              "roll": 1,
+              "digest": "414b2e77d14b2287d84980adb6ca2d66c056c4283c0a9f11fb33936a385cc987"
+            },
+            {
+              "roll": 2,
+              "digest": "52fbc20164ac7e8331f6564f5d96af8b4ba8c98fa05a750484cf9c093c5deda7"
+            },
+            {
+              "roll": 3,
+              "digest": "8404d5e913ae7d79a6344bb9527e7488497c3bb19d3e4540e92f3dfba436b687"
+            }
+          ],
+          "proof": "a98ddefe911d6bd0d6b58dd09a74610aa44d7c61d742e483ac5ed60c56758af3"
+        }
+      ],
+      "files": [
+        {
+          "roll": 1,
+          "bytes": 244,
+          "digest": "414b2e77d14b2287d84980adb6ca2d66c056c4283c0a9f11fb33936a385cc987",
+          "content": "VEtSIQEAAAABAAAAAgAAAPQAAAAvMju/UkoBAQEAXADdnzO0eyJpZCI6IlNUQUxMLUEiLCJoYWxsIjoiSEFMTC1BIiwib3JnYW5pemVyIjoiTUFLRVItQSIsIm9wZW4iOjEwMCwiY2xvc2UiOjQyMCwiY2FwYWNpdHkiOjEyMH1SSgIBAgBoAH+O/3x7ImlkIjoiR1JBSU4tQSIsInByb2R1Y3QiOiJCUkVBRC1BIiwiYmF0Y2giOiJCQVRDSC1BIiwidmVuZG9yIjoiQkFLRVItQSIsInRhZ3MiOlsiV0hFQVQiXSwid2VpZ2h0Ijo0MDAwfQ=="
+        },
+        {
+          "roll": 2,
+          "bytes": 269,
+          "digest": "52fbc20164ac7e8331f6564f5d96af8b4ba8c98fa05a750484cf9c093c5deda7",
+          "content": "VEtSIQEAAAACAAAAAgAAAA0BAABwtSSUUkoDAQEAXwCtVRK/eyJpZCI6IkNMQUlNLUEiLCJzdGFsbCI6IlNUQUxMLUEiLCJiYXRjaCI6IkJBVENILUEiLCJjYXJyaWVyIjoiQkFLRVItQSIsImF0IjoxMzAsIndlaWdodCI6MjQwMH1SSgQBAgB+AGLyIfR7ImlkIjoiU0NSRUVOLUEiLCJzdGFsbCI6IlNUQUxMLUEiLCJiYXRjaCI6IkJBVENILUEiLCJpbnNwZWN0b3IiOiJSRVZJRVdFUi1BIiwiYXQiOjE0MCwic3RhdHVzIjoiY2xlYXIiLCJwZXJtaXR0ZWQiOlsiV0hFQVQiXX0="
+        },
+        {
+          "roll": 3,
+          "bytes": 383,
+          "digest": "8404d5e913ae7d79a6344bb9527e7488497c3bb19d3e4540e92f3dfba436b687",
+          "content": "VEtSIQIAAAADAAAAAwAAAH8BAACQOfcwUkoFAgEAbgC1UpDNWwJJRAIaAmENdHJheQ0RAgwCU1RBTEwCGgJzdGFsbA1hAgwCQkFUQ0gCGgJiYXRjaA1hAgwCQVQCGhEWEAwCU0VSVklOR1MCGhIQDAJQRVJzRVJWSU5HAhoVEAwCRVZFTlQCGgJ2aXNpdA1hAl1SSgUCAgBuAKswGZZbAklEAhoCYQ10cmF5DRICDAJTVEFMTAIaAnN0YWxsDWECDAJCQVRDSAIaAmJhdGNoDWECDAJBVAIaERcQDAJTRVJWSU5HUwIaERIMAlBFUnNFUlZJTkcCGhUQDAJFVkVOVAIaAnZpc2l0DWECXVJKBgIDAGcABSrpa1sCSUQCGgJtb3ZlDWENEQIMAlNUQUxMAhoCc3RhbGwNYQIMAkJBVENIAhoCYmF0Y2gNYQIMAlJFQ0lQSUVOVAIaAnRlYW0NYQIMAkFUAhoSEBAMAkxPVFMCGnsCYQ10cmF5DRECfV0="
+        }
+      ]
+    },
+    {
+      "recipient": "TEAM-B",
+      "certificates": [
+        {
+          "schema": "TRAY-CERT-1",
+          "stall": "STALL-B",
+          "order": "MOVE-B-1",
+          "recipient": "TEAM-B",
+          "date": 300,
+          "portions": 26,
+          "weight": 1300,
+          "tickets": [
+            {
+              "roll": 5,
+              "ordinal": 1,
+              "from": 24,
+              "to": 128,
+              "digest": "494d3ebae1cf490167ad54b8fe90c0dce90368714474ba0568d31b101b40e140"
+            },
+            {
+              "roll": 5,
+              "ordinal": 2,
+              "from": 128,
+              "to": 244,
+              "digest": "c50e86339149c1eec8002002e32ad25792fa006e36aeccef8b49714f0c8bc22a"
+            },
+            {
+              "roll": 6,
+              "ordinal": 1,
+              "from": 24,
+              "to": 131,
+              "digest": "99e67962a5e9ff48c37fb8bd8808215c2d3a31adaa1b8222fb4e7a6e6842afd0"
+            },
+            {
+              "roll": 6,
+              "ordinal": 2,
+              "from": 131,
+              "to": 269,
+              "digest": "4dc93991ee24f54abae876c8077bb1cc2af4a0329fe3ede459bf62189a16d20d"
+            },
+            {
+              "roll": 7,
+              "ordinal": 1,
+              "from": 24,
+              "to": 146,
+              "digest": "1d6fff212bdcc35668c2480092ae0434bc2b4371b34bed5aea7425860115c911"
+            },
+            {
+              "roll": 7,
+              "ordinal": 2,
+              "from": 146,
+              "to": 268,
+              "digest": "0d5d9abab80d15bf8b6d2e42b84322645868947101fbc3fa7841146c8c95bfe5"
+            },
+            {
+              "roll": 7,
+              "ordinal": 3,
+              "from": 268,
+              "to": 394,
+              "digest": "fcc00ba3478223c5664b2e9271e34d418e5a25e584f09b400439d640c4fce25a"
+            }
+          ],
+          "originals": [
+            {
+              "roll": 5,
+              "digest": "24c86526e5fcbf31ae08ca077320e84a7d842347b40c4e2550ecc27702d8e1c1"
+            },
+            {
+              "roll": 6,
+              "digest": "e0160d4614c419fd7bb1fee01b8d8b9063b3e6a321f12861101c59a6be0b16c8"
+            },
+            {
+              "roll": 7,
+              "digest": "1230652ef7d9efd3109e9c768b01168e5839946b4ee5bd93fc09beba6d43e7a4"
+            }
+          ],
+          "proof": "74f6542ab10d271a2c427f6b742e002992009e1281fd76fa2412fccf3796fed0"
+        }
+      ],
+      "files": [
+        {
+          "roll": 5,
+          "bytes": 244,
+          "digest": "24c86526e5fcbf31ae08ca077320e84a7d842347b40c4e2550ecc27702d8e1c1",
+          "content": "VEtSIQEAAAAFAAAAAgAAAPQAAAB6uhhwUkoBAQEAXADt+ot9eyJpZCI6IlNUQUxMLUIiLCJoYWxsIjoiSEFMTC1CIiwib3JnYW5pemVyIjoiTUFLRVItQiIsIm9wZW4iOjExMCwiY2xvc2UiOjQ0MCwiY2FwYWNpdHkiOjEyMH1SSgIBAgBoALMVEmx7ImlkIjoiR1JBSU4tQiIsInByb2R1Y3QiOiJCUkVBRC1CIiwiYmF0Y2giOiJCQVRDSC1CIiwidmVuZG9yIjoiQkFLRVItQiIsInRhZ3MiOlsiV0hFQVQiXSwid2VpZ2h0IjozNjAwfQ=="
+        },
+        {
+          "roll": 6,
+          "bytes": 269,
+          "digest": "e0160d4614c419fd7bb1fee01b8d8b9063b3e6a321f12861101c59a6be0b16c8",
+          "content": "VEtSIQEAAAAGAAAAAgAAAA0BAAA9h2B3UkoDAQEAXwDDRUPweyJpZCI6IkNMQUlNLUIiLCJzdGFsbCI6IlNUQUxMLUIiLCJiYXRjaCI6IkJBVENILUIiLCJjYXJyaWVyIjoiQkFLRVItQiIsImF0IjoxNTAsIndlaWdodCI6MTgwMH1SSgQBAgB+AEkBwPF7ImlkIjoiU0NSRUVOLUIiLCJzdGFsbCI6IlNUQUxMLUIiLCJiYXRjaCI6IkJBVENILUIiLCJpbnNwZWN0b3IiOiJSRVZJRVdFUi1CIiwiYXQiOjE1NSwic3RhdHVzIjoiY2xlYXIiLCJwZXJtaXR0ZWQiOlsiV0hFQVQiXX0="
+        },
+        {
+          "roll": 7,
+          "bytes": 507,
+          "digest": "1230652ef7d9efd3109e9c768b01168e5839946b4ee5bd93fc09beba6d43e7a4",
+          "content": "VEtSIQIAAAAHAAAABAAAAPsBAACdJbLaUkoFAgEAbgDW9EsFWwJJRAIaAmINdHJheQ0RAgwCU1RBTEwCGgJzdGFsbA1iAgwCQkFUQ0gCGgJiYXRjaA1iAgwCQVQCGhEYEAwCU0VSVklOR1MCGhEWDAJQRVJzRVJWSU5HAhoVEAwCRVZFTlQCGgJ2aXNpdA1iAl1SSgUCAgBuAOMY2xNbAklEAhoCYg10cmF5DRICDAJTVEFMTAIaAnN0YWxsDWICDAJCQVRDSAIaAmJhdGNoDWICDAJBVAIaERgVDAJTRVJWSU5HUwIaERAMAlBFUnNFUlZJTkcCGhUQDAJFVkVOVAIaAnZpc2l0DWICXVJKBgIDAHIApVzOEVsCSUQCGgJtb3ZlDWINEQIMAlNUQUxMAhoCc3RhbGwNYgIMAkJBVENIAhoCYmF0Y2gNYgIMAlJFQ0lQSUVOVAIaAnRlYW0NYgIMAkFUAhoSERAMAkxPVFMCGnsCYg10cmF5DRECDAJiDXRyYXkNEgJ9XVJKBgIEAGUA59K/qVsCSUQCGgJkdXANEQIMAlNUQUxMAhoCc3RhbGwNYgIMAkJBVENIAhoCYmF0Y2gNYgIMAlJFQ0lQSUVOVAIaAndhbGsNaW4CDAJBVAIaEhYQDAJMT1RTAhp7AmENdHJheQ0RAn1d"
+        }
+      ]
+    }
+  ]
+}

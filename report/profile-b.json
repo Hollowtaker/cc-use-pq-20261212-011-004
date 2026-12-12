@@ -1,0 +1,62 @@
+{
+  "layout": {
+    "direct": 3,
+    "transformed": 1,
+    "complete": 3,
+    "partial": 1
+  },
+  "totals": {
+    "bytes": 1272,
+    "sections": 9,
+    "faults": 1,
+    "unreadableBytes": 107
+  },
+  "rows": [
+    {
+      "roll": 5,
+      "bytes": 244,
+      "edition": 1,
+      "complete": true,
+      "checksum": "24c86526e5fcbf31ae08ca077320e84a7d842347b40c4e2550ecc27702d8e1c1",
+      "sections": 2,
+      "unreadableBytes": 0,
+      "firstRecord": 24,
+      "endOfLast": 244
+    },
+    {
+      "roll": 6,
+      "bytes": 269,
+      "edition": 1,
+      "complete": true,
+      "checksum": "e0160d4614c419fd7bb1fee01b8d8b9063b3e6a321f12861101c59a6be0b16c8",
+      "sections": 2,
+      "unreadableBytes": 0,
+      "firstRecord": 24,
+      "endOfLast": 269
+    },
+    {
+      "roll": 7,
+      "bytes": 507,
+      "edition": 2,
+      "complete": true,
+      "checksum": "1230652ef7d9efd3109e9c768b01168e5839946b4ee5bd93fc09beba6d43e7a4",
+      "sections": 4,
+      "unreadableBytes": 0,
+      "firstRecord": 24,
+      "endOfLast": 507
+    },
+    {
+      "roll": 8,
+      "bytes": 252,
+      "edition": 1,
+      "complete": false,
+      "checksum": "58e3adf6f37f42cdc51d66dd4232f1a83bce2c2e582d4bc783129d818efc9ad8",
+      "sections": 1,
+      "unreadableBytes": 107,
+      "firstRecord": 24,
+      "endOfLast": 145
+    }
+  ],
+  "omitted": 0,
+  "ignored": 0
+}

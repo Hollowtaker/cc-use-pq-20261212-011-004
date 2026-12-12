@@ -1,0 +1,15 @@
+{
+  "stall": "STALL-A",
+  "from": 250,
+  "date": 300,
+  "stats": {
+    "unchanged": 1,
+    "lost": 0,
+    "added": 0,
+    "changed": 0
+  },
+  "delta": [],
+  "omitted": 0,
+  "earlierPortions": 20,
+  "currentPortions": 20
+}

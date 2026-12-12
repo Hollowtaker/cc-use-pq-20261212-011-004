@@ -1,0 +1,100 @@
+{
+  "accepted": true,
+  "roll": 8,
+  "restored": [
+    {
+      "roll": 8,
+      "ordinal": 2,
+      "from": 145,
+      "to": 260,
+      "digest": "6bfe4acb7ae15059ca7fd64f435a3dde0c5f7053e009b1b5ab7cd2de8937f12f"
+    }
+  ],
+  "defects": [
+    {
+      "ordinal": 2,
+      "from": 145,
+      "to": 252,
+      "reason": "section outside physical bounds"
+    }
+  ],
+  "previous": "58e3adf6f37f42cdc51d66dd4232f1a83bce2c2e582d4bc783129d818efc9ad8",
+  "current": "0a3c4a8e36d205135544fc4fbf0a7f6bcf1bfefdeff97f2311e4ffad3e479059",
+  "changes": {
+    "stall": "STALL-B",
+    "from": 300,
+    "date": 300,
+    "stats": {
+      "unchanged": 2,
+      "lost": 0,
+      "added": 1,
+      "changed": 0
+    },
+    "delta": [
+      {
+        "id": "MOVE-B-2",
+        "status": "added",
+        "previous": null,
+        "current": {
+          "id": "MOVE-B-2",
+          "recipient": "TEAM-B",
+          "batch": "BATCH-B",
+          "state": "cleared",
+          "reasons": [],
+          "lots": [
+            "B-TRAY-3"
+          ],
+          "weight": 400,
+          "portions": 8,
+          "evidence": [
+            {
+              "roll": 5,
+              "ordinal": 1,
+              "from": 24,
+              "to": 128,
+              "digest": "494d3ebae1cf490167ad54b8fe90c0dce90368714474ba0568d31b101b40e140"
+            },
+            {
+              "roll": 5,
+              "ordinal": 2,
+              "from": 128,
+              "to": 244,
+              "digest": "c50e86339149c1eec8002002e32ad25792fa006e36aeccef8b49714f0c8bc22a"
+            },
+            {
+              "roll": 6,
+              "ordinal": 1,
+              "from": 24,
+              "to": 131,
+              "digest": "99e67962a5e9ff48c37fb8bd8808215c2d3a31adaa1b8222fb4e7a6e6842afd0"
+            },
+            {
+              "roll": 6,
+              "ordinal": 2,
+              "from": 131,
+              "to": 269,
+              "digest": "4dc93991ee24f54abae876c8077bb1cc2af4a0329fe3ede459bf62189a16d20d"
+            },
+            {
+              "roll": 8,
+              "ordinal": 1,
+              "from": 24,
+              "to": 145,
+              "digest": "609a4f2c01d19caffded711659b6970ceea4d2845cac106b41a0e2ad30e13414"
+            },
+            {
+              "roll": 8,
+              "ordinal": 2,
+              "from": 145,
+              "to": 260,
+              "digest": "6bfe4acb7ae15059ca7fd64f435a3dde0c5f7053e009b1b5ab7cd2de8937f12f"
+            }
+          ]
+        }
+      }
+    ],
+    "omitted": 0,
+    "earlierPortions": 26,
+    "currentPortions": 34
+  }
+}
